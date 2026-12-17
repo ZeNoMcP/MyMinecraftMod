@@ -1,46 +1,29 @@
+MIRACULOUS BREATHING - add-on for Nastia's Miracle Stones (Minecraft 1.20.1, Forge 47.x)
 
-Source installation information for modders
--------------------------------------------
-This code follows the Minecraft Forge installation methodology. It will apply
-some small patches to the vanilla MCP source code, giving you and it access 
-to some of the data and functions you need to build a successful mod.
+HOW TO GET THE .JAR (free, no installs)
+1. Make a free account at github.com and click "New repository" (name it anything, set it to Private or Public).
+2. On the new repo page click "uploading an existing file".
+3. Unzip this folder, then drag EVERYTHING inside it into the upload box
+   (src folder, build.gradle, settings.gradle, gradle.properties, README.txt ...). Click "Commit changes".
+4. The hidden ".github" folder is often skipped by drag-and-drop. Check the repo: if you don't see
+   .github/workflows/build.yml, click Add file > Create new file, type the name
+   .github/workflows/build.yml  and paste the contents of build.yml.txt, then Commit.
+5. Click the "Actions" tab. A run called "Build mod" starts by itself (takes 3-6 minutes).
+6. When it has a green check, open it and download "miraculous-breath-jar" at the bottom.
+   Unzip that - the .jar inside is your add-on.
+7. If the run turns red, open it, copy the error text and send it to Claude.
 
-Note also that the patches are built against "un-renamed" MCP source code (aka
-SRG Names) - this means that you will not be able to read them directly against
-normal code.
+INSTALL
+Put the .jar in your Minecraft mods folder next to Nastia's Miracle Stones (1.20.1 Forge).
+For multiplayer, the server and every player need the .jar.
 
-Setup Process:
-==============================
+HOW IT WORKS IN GAME
+- Hold a miraculous weapon (main hand or off-hand) and press B (changeable in Controls) to toggle Breathing Mode.
+- In Breathing Mode the weapon glows with a colored particle aura and its tooltip says "Breathing mode".
+- Hold right click to breathe underwater. Your arm rises to your mouth while you hold it.
+- While Breathing Mode is ON, right click is used only for breathing (the weapon's normal right-click
+  powers are blocked). Press B again to go back to normal.
 
-Step 1: Open your command-line and browse to the folder where you extracted the zip file.
-
-Step 2: You're left with a choice.
-If you prefer to use Eclipse:
-1. Run the following command: `./gradlew genEclipseRuns`
-2. Open Eclipse, Import > Existing Gradle Project > Select Folder 
-   or run `gradlew eclipse` to generate the project.
-
-If you prefer to use IntelliJ:
-1. Open IDEA, and import project.
-2. Select your build.gradle file and have it import.
-3. Run the following command: `./gradlew genIntellijRuns`
-4. Refresh the Gradle Project in IDEA if required.
-
-If at any point you are missing libraries in your IDE, or you've run into problems you can 
-run `gradlew --refresh-dependencies` to refresh the local cache. `gradlew clean` to reset everything 
-(this does not affect your code) and then start the process again.
-
-Mapping Names:
-=============================
-By default, the MDK is configured to use the official mapping names from Mojang for methods and fields 
-in the Minecraft codebase. These names are covered by a specific license. All modders should be aware of this
-license, if you do not agree with it you can change your mapping names to other crowdsourced names in your 
-build.gradle. For the latest license text, refer to the mapping file itself, or the reference copy here:
-https://github.com/MinecraftForge/MCPConfig/blob/master/Mojang.md
-
-Additional Resources: 
-=========================
-Community Documentation: https://docs.minecraftforge.net/en/1.20.1/gettingstarted/
-LexManos' Install Video: https://youtu.be/8VEdtQLuLO0
-Forge Forums: https://forums.minecraftforge.net/
-Forge Discord: https://discord.minecraftforge.net/
+ADDING MORE WEAPONS
+After the first launch a file config/miraculous_breath-common.toml appears.
+Add the start of a weapon's item name to weaponPrefixes (for example "monkey_staff") and restart the game.

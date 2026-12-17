@@ -1,0 +1,8 @@
+{
+  "key.categories.miraculous_breath": "Miraculous Breathing",
+  "key.miraculous_breath.toggle": "Toggle Breathing Mode",
+  "msg.miraculous_breath.on": "Breathing mode ON - hold right click to breathe underwater",
+  "msg.miraculous_breath.off": "Breathing mode OFF",
+  "msg.miraculous_breath.no_weapon": "Hold a miraculous weapon first",
+  "tooltip.miraculous_breath.mode": "Breathing mode"
+}

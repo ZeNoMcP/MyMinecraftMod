@@ -1,0 +1,30 @@
+modLoader="javafml"
+loaderVersion="[47,)"
+license="MIT"
+
+[[mods]]
+modId="miraculous_breath"
+version="${mod_version}"
+displayName="Miraculous Breathing"
+description='''Add-on for Nastia's Miracle Stones. Toggle a breathing mode on miraculous weapons, then hold right click to breathe underwater.'''
+
+[[dependencies.miraculous_breath]]
+modId="forge"
+mandatory=true
+versionRange="[47,)"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.miraculous_breath]]
+modId="minecraft"
+mandatory=true
+versionRange="[1.20.1,1.21)"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.miraculous_breath]]
+modId="nastyas_miracle_stones_mod"
+mandatory=false
+versionRange="[0,)"
+ordering="AFTER"
+side="BOTH"
